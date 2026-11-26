@@ -1,29 +1,23 @@
-# 👋 Hi, I’m Julio Valcárcel
+# Hola, soy Julio 👋
 
-💻 I’m currently studying **Multiplatform Application Development (2DAM)**  
-🔐 Passionate about **Cybersecurity & Software Development**  
-🌱 Learning: Java, HTML, CSS, JavaScript, SQL & Git  
-🚀 Building projects in web & desktop apps  
-📂 Check out my repositories to see my progress  
+Técnico en **Desarrollo de Aplicaciones Multiplataforma (DAM)** por el CPR Liceo La Paz (A Coruña), cursando la especialización en **Ciberseguridad**. Me interesa tanto construir software como entender cómo se protege.
 
----
+## 🛠️ Stack
 
-## ⚙️ Languages and Tools
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Desarrollo:** TypeScript · Java · Node.js · Express · React Native · Expo · Prisma · PostgreSQL · Git
+**Sistemas y redes:** Linux (Debian, Kali) · Docker · Windows Server / Active Directory · Entra ID · VirtualBox · Nmap · Wireshark · Snort
+**Ciberseguridad:** pentesting en laboratorios · enumeración de servicios · CTFs (DockerLabs)
 
----
+## 🔐 Ciberseguridad
 
-## 📊 GitHub Stats
-![Julio's GitHub stats](https://github-readme-stats.vercel.app/api?username=juliovalcarcel&show_icons=true&theme=radical)
+Practico con máquinas de laboratorio y CTFs. Mis writeups están publicados aquí:
+- **[Baremetal (DockerLabs)](https://juliovalcarceee.github.io/writeup-baremetal/)**: IPMI expuesto, CVE-2013-4786 y acceso root por Serial Over LAN.
 
----
+## 💼 Busco
 
-## 🎯 Goals
-- Finish DAM with strong projects
-- Keep improving in **Cybersecurity**
-- Contribute to open-source projects
+Mi primera oportunidad profesional en el sector tecnológico, en desarrollo o en ciberseguridad y sistemas. Me interesa especialmente el trabajo práctico y los equipos que aprenden juntos.
+
+## 📫 Contacto
+
+- LinkedIn: [linkedin.com/in/julio-valcárcel-vigier-4ab43b307](https://www.linkedin.com/in/julio-valcárcel-vigier-4ab43b307)
+- Ubicación: A Coruña, España
