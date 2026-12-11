@@ -94,13 +94,13 @@ Resuelvo máquinas de laboratorio y documento cada una con su cadena de ataque, 
 
 ---
 
-### 📊 Actividad
+### 📊 GitHub
 
 <div align="center">
 
-![Estadísticas de Julio](https://github-readme-stats.vercel.app/api?username=juliovalcarceee&show_icons=true&hide_border=true&theme=default&count_private=true)
-
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=juliovalcarceee&layout=compact&hide_border=true&langs_count=8)
+![Seguidores](https://img.shields.io/github/followers/juliovalcarceee?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&color=1d1d1d)
+![Estrellas](https://img.shields.io/github/stars/juliovalcarceee?style=for-the-badge&logo=github&logoColor=white&label=Estrellas&color=c9972d)
+![Repositorios](https://img.shields.io/badge/Repos_públicos-24-0e5bb5?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
