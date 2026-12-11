@@ -6,10 +6,10 @@
 
 ![A Coruña](https://img.shields.io/badge/A%20Coruña-España-0e5bb5?style=flat-square)
 ![DAM](https://img.shields.io/badge/Titulado-DAM-127a63?style=flat-square)
-![Ciberseguridad](https://img.shields.io/badge/Especialización-Ciberseguridad-c9972d?style=flat-square)
+![Ciberseguridad](https://img.shields.io/badge/Máster-Ciberseguridad-c9972d?style=flat-square)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julio-valcárcel-vigier-4ab43b307)
-[![Writeups](https://img.shields.io/badge/Writeups-DockerLabs-1d1d1d?style=for-the-badge&logo=github&logoColor=white)](https://juliovalcarceee.github.io/writeup-baremetal/)
+[![Writeups](https://img.shields.io/badge/Writeups-Pentesting-1d1d1d?style=for-the-badge&logo=github&logoColor=white)](#-ciberseguridad-en-práctica)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ### 🧭 Sobre mí
 
-Técnico en **Desarrollo de Aplicaciones Multiplataforma** que combina el desarrollo de software con la administración de sistemas y la **ciberseguridad ofensiva y defensiva**. Me gusta construir cosas y, después, entender cómo se pueden romper para protegerlas mejor.
+Técnico en **Desarrollo de Aplicaciones Multiplataforma**, actualmente en IT y cursando un **máster en Ciberseguridad**. Combino el desarrollo de software con la administración de sistemas y la seguridad **ofensiva y defensiva**. Me gusta construir cosas y, después, entender cómo se rompen para protegerlas mejor.
 
 ---
 
@@ -60,8 +60,9 @@ Active Directory · Entra ID · VirtualBox · Firewalls / VPN · Routers y switc
 ![Nmap](https://img.shields.io/badge/-Nmap-4682B4?style=flat-square)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/-Metasploit-000000?style=flat-square&logo=metasploit&logoColor=white)
+![Wazuh](https://img.shields.io/badge/-Wazuh-1f6feb?style=flat-square)
 
-Pentesting en laboratorios · Enumeración · CTFs · Snort · OpenSSL
+Pentesting en laboratorios · Enumeración · CTFs · FIM/SIEM · Hardening
 
 </td>
 </tr>
@@ -71,21 +72,46 @@ Pentesting en laboratorios · Enumeración · CTFs · Snort · OpenSSL
 
 ### 🎯 Ciberseguridad en práctica
 
-Resuelvo máquinas de laboratorio y CTFs. Estos son mis writeups publicados:
+Resuelvo máquinas de laboratorio y documento cada una con su cadena de ataque, evidencias y recomendaciones.
 
-| Máquina | Plataforma | Dificultad | Writeup |
+**🔴 Seguridad ofensiva — writeups**
+
+| Máquina | Plataforma | Vector | Dificultad | Writeup |
+|---|---|---|:--:|---|
+| **Baremetal** | DockerLabs | IPMI · CVE-2013-4786 · GRUB | 🟠 Medio | [Ver →](https://juliovalcarceee.github.io/writeup-baremetal/) |
+| **Dance-Samba** | DockerLabs | FTP anónimo · SMB · sudo | 🟠 Medio | [Ver →](https://juliovalcarceee.github.io/writeup-dance-samba/) |
+| **LFI.elf** | DockerLabs | LFI → RCE (PHP filter chains) | 🔴 Difícil | [Ver →](https://github.com/juliovalcarceee/lfi) |
+| **Bola** | DockerLabs | BOLA / API | 🟢 Fácil | [Ver →](https://github.com/juliovalcarceee/bola-dockerlabs) |
+| **CTG** | Laboratorio | IPMI · cipher-zero · SOL | 🟠 Medio | [Ver →](https://github.com/juliovalcarceee/writeup-ctg) |
+
+**🔵 Seguridad defensiva — blue team**
+
+| Proyecto | Entorno | Qué demuestra | Repositorio |
 |---|---|---|---|
-| **Baremetal** | DockerLabs | 🟠 Medio | [Ver writeup →](https://juliovalcarceee.github.io/writeup-baremetal/) |
+| **Wazuh en Windows** | Docker · Windows 11 | SIEM, agente, FIM y verificación de integridad con SHA-256 | [Ver →](https://github.com/juliovalcarceee/practica-wazuh-windows) |
 
-> **Temas que practico:** IPMI/BMC, enumeración de servicios, explotación de protocolos, escalada de privilegios y hardening.
+> **Temas que practico:** IPMI/BMC, enumeración de servicios, explotación de protocolos y de la lógica de aplicaciones, escalada de privilegios, monitorización de integridad (FIM) y hardening.
+
+---
+
+### 📊 Actividad
+
+<div align="center">
+
+![Estadísticas de Julio](https://github-readme-stats.vercel.app/api?username=juliovalcarceee&show_icons=true&hide_border=true&theme=default&count_private=true)
+
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=juliovalcarceee&layout=compact&hide_border=true&langs_count=8)
+
+</div>
 
 ---
 
 ### 📈 Actualmente
 
-- 🎓 Especialización en **Ciberseguridad**, CPR Liceo La Paz (2026–2027)
-- 🧪 Montando y auditando laboratorios de red en VirtualBox
-- 🌱 Profundizando en pentesting y administración de sistemas
+- 🎓 Cursando el **máster en Ciberseguridad** (CPR Liceo La Paz, 2026–2027)
+- 💼 Trabajando en **IT** (soporte y sistemas)
+- 🧪 Montando y auditando laboratorios de red, pentesting y blue team (Wazuh, FIM)
+- 🌱 Profundizando en explotación de protocolos y administración de sistemas
 
 ---
 
