@@ -48,8 +48,11 @@ Técnico en **Desarrollo de Aplicaciones Multiplataforma**, actualmente en IT y 
 ![Windows Server](https://img.shields.io/badge/-Windows%20Server-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 
 Active Directory · Entra ID · VirtualBox · Firewalls / VPN · Routers y switches
+Nube: Azure (Entra ID) · fundamentos de AWS
 
 </td>
 <td width="33%" valign="top">
@@ -67,6 +70,19 @@ Pentesting en laboratorios · Enumeración · CTFs · FIM/SIEM · Hardening
 </td>
 </tr>
 </table>
+
+---
+
+### 🤖 IA en el flujo de trabajo
+
+Integro asistentes de IA y modelos de lenguaje (LLMs) en mi día a día técnico como **acelerador**, manteniendo siempre el criterio y la verificación de lo que producen:
+
+- ⚙️ **Automatización y scripting** — genero y depuro scripts de PowerShell y Bash para tareas de sistemas y despliegues repetibles.
+- 💻 **Desarrollo asistido** — apoyo en la escritura, revisión y refactor de código, y en la resolución de errores.
+- 📄 **Documentación técnica** — informes, writeups y documentación clara a partir de evidencias reales.
+- 🎯 **Prompt engineering** — diseño de instrucciones precisas y reproducibles para obtener resultados fiables.
+
+> Uso la IA para ir más rápido y llegar más lejos, no para sustituir el entendimiento: reviso, pruebo y valido todo lo que entra en un proyecto.
 
 ---
 
