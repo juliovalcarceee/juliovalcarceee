@@ -84,6 +84,16 @@ Integro asistentes de IA y modelos de lenguaje (LLMs) en mi día a día técnico
 
 > Uso la IA para ir más rápido y llegar más lejos, no para sustituir el entendimiento: reviso, pruebo y valido todo lo que entra en un proyecto.
 
+### 🧠 Cómo trabajo con Claude
+
+Trato a Claude como un compañero que ejecuta: le doy el objetivo y el contexto, él propone y hace, y yo reviso, corrijo y apruebo. Lo uso para proyectos completos, no solo para preguntas sueltas.
+
+### 📺 Proyecto: Clave Cero
+
+Canal de YouTube de ciberseguridad para todos los públicos, producido con IA: guion, animación de personajes, voces, montaje y publicación diaria. Formato *Paco contra la Yaya*: estafas reales (SMS falsos, "hola mamá", falso soporte técnico...) explicadas con humor.
+
+👉 [youtube.com/@ClaveCeroES](https://www.youtube.com/@ClaveCeroES)
+
 ---
 
 ### 🎯 Ciberseguridad en práctica
